@@ -2,6 +2,7 @@
   "name": "pi-ups-monitor",
   "version": "1.0.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Headless Raspberry Pi image that monitors a UPS and reports to Healthchecks.io",
   "scripts": {
     "build": "./scripts/build-image.sh",

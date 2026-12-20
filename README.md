@@ -120,3 +120,11 @@ infrastructure repo rather than an image build.
 ```
 
 SSH over Tailscale after enrollment, then `sudo ups-board-status`.
+
+## License
+
+Original project work in this revision is source-available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This covers original configuration and build scripts, not the OS image, firmware, packages or other upstream inputs.
+
+[Earlier versions](https://github.com/djmango/pi-ups-monitor/tree/3fadccbd37b63360c57baae013460af31cb41b25) retain their original terms. Third-party rights and notices are unchanged.
+
+New original contributions must be offered under MITNC-1.0 unless agreed otherwise in writing. Identify third-party material and its license when submitting.
